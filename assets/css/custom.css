@@ -1,0 +1,57 @@
+/* Small additions on top of the Massively theme */
+
+/* Keep every project card image the same height */
+#main > .posts > article .image.fit img {
+	height: 230px;
+	object-fit: cover;
+	object-position: top center;
+}
+
+/* Skills line under the intro */
+#intro p.skills {
+	font-style: normal;
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	font-size: 0.85rem;
+	margin-bottom: 1.25rem;
+}
+
+/* Icon row in the intro */
+#intro ul.intro-icons {
+	margin: 0 0 2rem 0;
+}
+
+#intro ul.intro-icons li a {
+	font-size: 1.35rem;
+	padding: 0 0.6rem;
+	border-bottom: 0;
+}
+
+/* About section */
+#main > .about {
+	border-top: solid 2px #eeeeee;
+	padding: 4rem 4rem 2rem 4rem;
+	text-align: center;
+}
+
+#main > .about p {
+	max-width: 46rem;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+@media screen and (max-width: 736px) {
+	#main > .about {
+		padding: 3rem 1.5rem 1rem 1.5rem;
+	}
+
+	#main > .posts > article .image.fit img {
+		height: auto;
+	}
+}
+
+#main > .about ul.actions {
+	justify-content: center;
+}
