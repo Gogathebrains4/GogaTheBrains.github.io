@@ -3,8 +3,8 @@
 /* Keep every project card image the same height */
 #main > .posts > article .image.fit img {
 	height: 230px;
-	object-fit: cover;
-	object-position: top center;
+	object-fit: contain;
+	object-position: center;
 }
 
 /* Skills line under the intro */
