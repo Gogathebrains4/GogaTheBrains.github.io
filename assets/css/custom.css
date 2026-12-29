@@ -56,3 +56,423 @@
 #main > .about ul.actions {
 	justify-content: center;
 }
+
+/* Photo and headline in the intro */
+#intro {
+	justify-content: center;
+	padding-top: 7rem;
+}
+
+#intro .portrait {
+	width: 12rem;
+	height: 12rem;
+	object-fit: cover;
+	object-position: 50% 15%;
+	border-radius: 50%;
+	border: solid 4px #ffffff;
+	margin-bottom: 1.5rem;
+}
+
+#intro p.who {
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-style: normal;
+	font-weight: 700;
+	margin: 0 0 1rem 0;
+}
+
+#intro h1 {
+	font-size: 3.75rem;
+	max-width: 15em;
+}
+
+#intro > p {
+	max-width: 44rem;
+}
+
+/* On wide screens the photo sits on the right, opposite the logo */
+@media screen and (min-width: 981px) {
+	#intro {
+		display: grid;
+		grid-template-columns: minmax(0, 38rem) 21rem;
+		column-gap: 5rem;
+		justify-content: center;
+		align-content: center;
+		justify-items: start;
+		text-align: left;
+		padding: 5rem 4rem 22rem 4rem;
+	}
+
+	#intro > * {
+		grid-column: 1;
+	}
+
+	#intro > p {
+		text-align: left;
+	}
+
+	#intro .portrait {
+		grid-column: 2;
+		grid-row: 1 / span 6;
+		align-self: center;
+		width: 21rem;
+		height: 26rem;
+		border-radius: 0;
+		margin: 0;
+	}
+
+	#intro ul.intro-icons li a {
+		padding: 0 1.2rem 0 0;
+	}
+
+	#intro ul.actions {
+		margin-bottom: 0;
+	}
+}
+
+/* Results strip */
+#main > .results {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 2rem;
+	padding: 3rem 4rem;
+	background: #212931;
+	color: #ffffff;
+}
+
+#main > .results strong {
+	display: block;
+	color: #ffffff;
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-weight: 900;
+	font-size: 2.5rem;
+	line-height: 1.1;
+	margin-bottom: 0.5rem;
+}
+
+#main > .results span {
+	display: block;
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+
+/* Work section */
+#main > .work {
+	padding: 4rem;
+}
+
+#main > .work h2,
+#main > .about h2 {
+	font-size: 2.5rem;
+	line-height: 1.2;
+}
+
+#main > .work .job h3 {
+	margin: 0 0 0.25rem 0;
+}
+
+#main > .work .job p {
+	margin: 0 0 1rem 0;
+	font-style: italic;
+}
+
+#main > .work .cases,
+#main > .work .earlier {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 3rem 4rem;
+}
+
+#main > .work .cases article {
+	display: flex;
+	flex-direction: column;
+	border-top: solid 2px #212931;
+	padding-top: 1.5rem;
+}
+
+#main > .work .cases h4 {
+	font-size: 1.15rem;
+	line-height: 1.4;
+	text-transform: none;
+	letter-spacing: 0;
+}
+
+#main > .work .cases p {
+	margin: 0 0 1rem 0;
+	text-align: left;
+}
+
+#main > .work .cases p.tools {
+	margin-top: auto;
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-weight: 700;
+	font-size: 0.9rem;
+}
+
+#main > .work .note {
+	margin: 2.5rem 0 0 0;
+	padding: 1.25rem 1.5rem;
+	background: #f3f3f3;
+}
+
+#main > .work .earlier p:last-child {
+	margin-bottom: 0;
+}
+
+/* Featured project result */
+#main > .post.featured .big {
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-size: 1.35rem;
+	line-height: 1.3;
+	margin-bottom: 1.5rem;
+}
+
+#main > .post.featured .big strong {
+	display: block;
+	font-weight: 900;
+	font-size: 3.5rem;
+	line-height: 1.1;
+}
+
+#main > .post.featured header.major > h2 {
+	font-size: 2.75rem;
+}
+
+/* More projects */
+#main > .more {
+	padding: 0;
+}
+
+#main > .more > summary {
+	padding: 2rem;
+	text-align: center;
+	cursor: pointer;
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-weight: 900;
+	font-size: 1.1rem;
+	color: #212931;
+}
+
+#main > .more > summary:hover {
+	color: #18bfef;
+}
+
+#main > .more > .posts {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	border-top: solid 2px #eeeeee;
+}
+
+#main > .more > .posts > article {
+	padding: 4rem;
+	text-align: center;
+	border-top: solid 2px #eeeeee;
+}
+
+#main > .more > .posts > article:nth-child(even) {
+	border-left: solid 2px #eeeeee;
+}
+
+#main > .more > .posts .image.fit img {
+	height: 230px;
+	object-fit: contain;
+}
+
+/* About extras */
+#main > .about ul.facts {
+	max-width: 46rem;
+	margin: 0 auto 2rem auto;
+	text-align: left;
+}
+
+#main > .about p.cta {
+	text-align: center;
+	font-weight: 700;
+}
+
+@media screen and (max-width: 980px) {
+	#main > .more > .posts > article {
+		padding: 2.5rem;
+	}
+}
+
+@media screen and (max-width: 736px) {
+	#intro {
+		padding-top: 6rem;
+	}
+
+	#intro .portrait {
+		width: 10rem;
+		height: 10rem;
+	}
+
+	#intro h1 {
+		font-size: 2.5rem;
+	}
+
+	/* The theme hides these buttons on phones */
+	#intro ul.actions {
+		display: flex;
+		width: 100%;
+	}
+
+	#main > .results {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		padding: 2rem 1.5rem;
+	}
+
+	#main > .results strong {
+		font-size: 2rem;
+	}
+
+	#main > .work {
+		padding: 3rem 1.5rem;
+	}
+
+	#main > .work h2,
+	#main > .about h2,
+	#main > .post.featured header.major > h2 {
+		font-size: 2rem;
+	}
+
+	#main > .work .cases,
+	#main > .work .earlier,
+	#main > .more > .posts {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	#main > .more > .posts > article {
+		padding: 2rem 1.5rem;
+	}
+
+	#main > .more > .posts > article:nth-child(even) {
+		border-left: 0;
+	}
+}
+
+/* Small fixes on top of the theme */
+.site-logo {
+	border-bottom: 0;
+}
+
+#main > .work .job h3 {
+	text-transform: none;
+	letter-spacing: 0;
+	font-size: 1.35rem;
+}
+
+#main > .post.featured .big {
+	font-style: normal;
+}
+
+#main > .more > .posts ul.actions {
+	width: 100%;
+	margin-left: 0;
+	margin-bottom: 0;
+}
+
+#main > .more > .posts ul.actions li {
+	padding-left: 0;
+}
+
+@media screen and (max-width: 736px) {
+	.site-logo img {
+		width: 110px;
+	}
+
+	#intro {
+		padding-top: 7rem;
+	}
+}
+
+/* Keep buttons inside the card */
+#main > .more > .posts > article {
+	min-width: 0;
+	box-sizing: border-box;
+}
+
+#main > .more > .posts ul.actions li,
+#main > .more > .posts ul.actions li .button {
+	box-sizing: border-box;
+	max-width: 100%;
+	margin-left: 0;
+	margin-right: 0;
+}
+
+/* Bold result on every project card */
+#main .posts .big {
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-size: 1.05rem;
+	line-height: 1.4;
+	text-align: center;
+	margin-bottom: 1.5rem;
+}
+
+#main .posts .big strong {
+	display: block;
+	font-weight: 900;
+	font-size: 2.25rem;
+	line-height: 1.15;
+}
+
+/* The fifth project fills the last row */
+@media screen and (min-width: 737px) {
+	#main > .posts > article:nth-child(5) {
+		width: 100%;
+	}
+
+	#main > .posts > article:nth-child(5) > p {
+		max-width: 40rem;
+		margin-left: auto;
+		margin-right: auto;
+	}
+}
+
+/* Size the results so number and noun stay on one line */
+#main > .results strong {
+	font-size: 1.75rem;
+	white-space: nowrap;
+}
+
+@media screen and (max-width: 980px) {
+	#main > .results {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media screen and (max-width: 736px) {
+	#main > .results strong {
+		font-size: 1.35rem;
+	}
+}
+
+/* Lift the cards when someone hovers over them */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+	#main .posts > article,
+	#main > .work .cases article {
+		position: relative;
+		background: #ffffff;
+		transition: transform 0.25s ease, box-shadow 0.25s ease;
+	}
+
+	#main .posts > article:hover {
+		transform: translateY(-6px);
+		box-shadow: 0 1rem 2.5rem rgba(33, 41, 49, 0.22);
+		z-index: 1;
+	}
+
+	#main > .work .cases article:hover {
+		transform: translateY(-6px);
+		box-shadow: 0 0 0 1.25rem #ffffff, 0 1rem 2.5rem 1.25rem rgba(33, 41, 49, 0.22);
+		z-index: 1;
+	}
+}
+
+/* Keep the two intro paragraphs close together */
+#main > .work .lead {
+	text-align: left;
+	margin-bottom: 1.25rem;
+}
+
+#main > .work .lead + .cases {
+	margin-top: 2.5rem;
+}
