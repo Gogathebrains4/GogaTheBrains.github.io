@@ -507,3 +507,13 @@
 	font-size: 0.95rem;
 	color: rgba(255, 255, 255, 0.8);
 }
+
+/* Line up the small About headings with the text */
+#main > .about h3 {
+	max-width: 46rem;
+	margin: 0 auto 1rem auto;
+	text-align: left;
+	text-transform: none;
+	letter-spacing: 0;
+	font-size: 1.35rem;
+}
