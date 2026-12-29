@@ -476,3 +476,10 @@
 #main > .work .lead + .cases {
 	margin-top: 2.5rem;
 }
+
+/* Close the empty space between the buttons and the menu bar */
+@media screen and (min-width: 981px) {
+	#intro {
+		padding-bottom: 11rem;
+	}
+}
