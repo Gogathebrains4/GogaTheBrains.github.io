@@ -480,6 +480,30 @@
 /* Close the empty space between the buttons and the menu bar */
 @media screen and (min-width: 981px) {
 	#intro {
-		padding-bottom: 11rem;
+		padding-bottom: 14rem;
 	}
+}
+
+/* Make the contact details easy to read */
+#footer .contact p,
+#footer .contact p a {
+	font-size: 1.15rem;
+	line-height: 1.6;
+	text-align: left;
+	color: #212931;
+}
+
+#footer .contact h3 {
+	font-size: 1rem;
+	letter-spacing: 0.04em;
+	color: #212931;
+}
+
+#footer .contact ul.icons li a:before {
+	font-size: 1.25rem;
+}
+
+#copyright {
+	font-size: 0.95rem;
+	color: rgba(255, 255, 255, 0.8);
 }
